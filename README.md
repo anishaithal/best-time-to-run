@@ -28,6 +28,18 @@ Bengaluru by season:
 | Monsoon (Jun-Sep) | 96 | 16.9 | 16.1 | -5% |
 | Post-monsoon (Oct-Nov) | 47 | 48.3 | 34.9 | -28% |
 
+### Does the history length matter?
+
+The usual cleanest hour uses the previous 30 days. Here is its average PM2.5 with other lengths, on the same days for each city:
+
+| City | Days | 14 days | 30 days | 60 days |
+|---|---|---|---|---|
+| Bengaluru | 267 | 30.9 | 30.3 | 31.6 |
+| Delhi | 284 | 60.3 | 60.5 | 60.6 |
+| Mumbai | 288 | 27.6 | 27.5 | 27.8 |
+
+The differences are too small to pick a clear winner, so it stays at 30. In the post-monsoon months, 60 days did worse than 30 in all three cities (43.8 against 34.9 in Bengaluru), probably because it reacts too slowly when the season changes.
+
 The forecast test is still collecting data. Results appear on the dashboard after 14 days.
 
 ## How it works
