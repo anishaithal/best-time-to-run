@@ -2,7 +2,7 @@ name: Daily ingest
 
 on:
   schedule:
-    - cron: "17 8 * * *" # 1:47 pm IST, GitHub often starts hours late
+    - cron: "17 2,8 * * *" # 7:47 am and 1:47 pm IST, GitHub often starts hours late
   workflow_dispatch:
 
 permissions:
