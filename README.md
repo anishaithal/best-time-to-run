@@ -1,5 +1,7 @@
 # Best time to run
 
+**[Live dashboard](https://best-time-to-run.streamlit.app)**
+
 Is 6 am really the best time to run in Bengaluru? Not in winter: the air at the usual cleanest hour, mostly 2-4 pm, had 32% less PM2.5.
 
 To answer that, I built a pipeline that collects hourly readings from 9 monitoring stations and a daily forecast, stores them as Parquet, cleans and matches them with SQL in DuckDB, and backtests different ways of picking an hour. It runs daily on GitHub Actions, with the results in a Streamlit dashboard.
